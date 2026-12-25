@@ -17,3 +17,4 @@
 ## 🛠️ Technologies Used
 * **HTML5:** Page structure and semantic markup.
 * **CSS3:** Card design, layout alignment (Flexbox), and page styling.
+<img width="1917" height="941" alt="hphtmlsite" src="https://github.com/user-attachments/assets/765e06e6-535d-4c8d-9b9f-601601ad1488" />
