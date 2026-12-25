@@ -1,17 +1,19 @@
-# Harry Potter Film Rehberi
+#Harry Potter Movie Guide
 
-Harry Potter serisinin 8 filmini bir arada sunan, HTML ve CSS kullanılarak geliştirilmiş ilk web sitesi projem.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
-🔗 **Canlı Önizleme:** [https://adaarmt.github.io/harry-potter-filmleri/](https://adaarmt.github.io/harry-potter-filmleri/)
+> My first website project, developed using HTML and CSS, showcasing all **8 films** of the Harry Potter series in one place.
 
-## Özellikler
+🔗 **Live Preview:** [adaarmt.github.io/harry-potter-filmleri](https://adaarmt.github.io/harry-potter-filmleri/)
 
-* **8 Filmlik Tam Liste:** kadar tüm filmler.
-* **Detaylı Film Kartları:** Her film için afiş, çıkış yılı, süre, yönetmen, IMDb puanı, özet ve unutulmaz replikler.
-* **Hızlı Gezinme:** Sayfa içi bağlantılarla istenen filme doğrudan geçiş.
-* **Fragman Bağlantıları:** Her filmin YouTube fragmanına yönlendiren butonlar.
+##Features
+*  **Complete 8-Film List:** Covers the entire series from the first film to the last.
+*  **Detailed Movie Cards:** Includes poster, release year, runtime, director, IMDb rating, synopsis, and memorable quotes for each film.
+*  **Quick Navigation:** Jump directly to any film using in-page anchor links.
+*  **Trailer Links:** Buttons directing users to each film's YouTube trailer.
 
-## Kullanılan Teknolojiler
-
-* **HTML5:** Sayfa iskeleti ve semantik yapı.
-* **CSS3:** Kart tasarımı, hizalama (Flexbox) ve sayfa stilleri.
+## 🛠️ Technologies Used
+* **HTML5:** Page structure and semantic markup.
+* **CSS3:** Card design, layout alignment (Flexbox), and page styling.
